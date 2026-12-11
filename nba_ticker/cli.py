@@ -25,7 +25,7 @@ def build_parser() -> argparse.ArgumentParser:
                    help="render the LED panel image (default: on)")
     p.add_argument("--popup", choices=["first", "always", "never"], default="first",
                    help="when to open the preview window (default: first)")
-    p.add_argument("--scroll-interval", type=float, default=0,
+    p.add_argument("--scroll-interval", type=float, default=5,
                    help="seconds per game for scrolling preview (0=disabled, e.g. 3 for 3s per game)")
     p.add_argument("--db", action=argparse.BooleanOptionalAction, default=None, help="enable/disable Postgres")
     p.add_argument("--aws", action=argparse.BooleanOptionalAction, default=None, help="enable/disable AWS IoT publish")
